@@ -1,7 +1,9 @@
 ## 💫 About Me:
-💻 Full-stack Developer at **Prasar Bharati**, Guwahati<br>
+💻 Full-stack Developer at **Alterera **, Guwahati<br>
+Freelance Web Developer with **8+ projects** delivered for clients and businesses<br>
 ⚛️ I build responsive frontends with React & Next.js and fast backends with Node.js<br>
 🌱 Always learning and building new projects<br>
+💼 Open to freelance projects, so feel free to reach out!<br>
 📫 Reach me at **ayushjaishi2901@gmail.com**
 
 ## 🌐 Socials:
