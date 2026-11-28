@@ -62,7 +62,6 @@ Freelance Web Developer with **8+ projects** delivered for clients and businesse
 ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
 ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
 
-## 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=ayushjaishi&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=ayushjaishi&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
