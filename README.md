@@ -1,10 +1,11 @@
-## 💫 About Me:
-💻 Full-stack Developer at **Alterera **, Guwahati<br>
-Freelance Web Developer with **8+ projects** delivered for clients and businesses<br>
-⚛️ I build responsive frontends with React & Next.js and fast backends with Node.js<br>
-🌱 Always learning and building new projects<br>
-💼 Open to freelance projects, so feel free to reach out!<br>
-📫 Reach me at **ayushjaishi2901@gmail.com**
+## 💫 About Me
+
+💻 **Full-Stack Developer** at **Alterera Networks**, Guwahati<br>
+🚀 **Freelance Web Developer** with **8+ projects** delivered for clients across different industries<br>
+⚛️ Building responsive, user-friendly frontends with **React** and **Next.js**, backed by scalable **Node.js** APIs<br>
+🌱 Passionate about clean code, performance, and continuously learning new technologies<br>
+💼 **Open to freelance opportunities and collaborations**<br>
+📫 Reach me at **[ayushjaishi2901@gmail.com](mailto:ayushjaishi2901@gmail.com)**
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushjaishi)
