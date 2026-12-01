@@ -1,6 +1,6 @@
 ## 💫 About Me
 
-💻 **Full-Stack Developer** at **Alterera Networks**, Guwahati<br>
+💻 **Full-Stack Developer** at **Alterera Networks**<br>
 🚀 **Freelance Web Developer** with **8+ projects** delivered for clients across different industries<br>
 ⚛️ Building responsive, user-friendly frontends with **React** and **Next.js**, backed by scalable **Node.js** APIs<br>
 🌱 Passionate about clean code, performance, and continuously learning new technologies<br>
